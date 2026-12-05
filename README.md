@@ -4,6 +4,10 @@
 >
 > An interactive dashboard for citizen-request analysis across nine cities in the Guangdong–Hong Kong–Macao Greater Bay Area.
 
+**[在线看板 · Live demo](https://mc63609.github.io/minsheng-dashboard/)** —— 打开即用，无需安装，数据全部随页面加载。
+
+![看板首页](figures/00_dashboard_preview.png)
+
 ![主题分布](figures/02_topic_distribution.png)
 
 ---
@@ -96,7 +100,7 @@ minsheng-dashboard/
 │   └── verify-data.mjs     # 数据完整性校验
 ├── public/data/
 │   └── dashboard.json      # 前端数据（脱敏，约 1.4 MB）
-├── dist/                   # 构建产物，可直接静态托管
+├── docs/                   # 构建产物，GitHub Pages 直接从这里发布
 ├── data/aggregate/         # 聚合统计结果（10 个 CSV + 汇总 xlsx）
 ├── figures/                # 18 张分析图 + 分析图册.html
 ├── notebooks/              # 分析过程（输出已清空）
@@ -118,7 +122,7 @@ npm run dev        # 开发模式，默认 http://localhost:5173
 
 ```bash
 npm run build
-npx serve dist
+npx serve docs
 ```
 
 不装依赖也可以直接看分析图：用浏览器打开 `figures/分析图册.html`。
@@ -154,7 +158,7 @@ npx serve dist
 
 看板前端（React + ECharts）整合、交互设计与交付文档由团队共同完成。成员姓名经本人同意后列出。
 
-分工对应到交付物：数据层对应 `data/raw` 的字段规范与 `tools/anonymize.py`；建模与分析对应 `notebooks/`、`data/aggregate/`；可视化对应 `figures/`；看板对应 `src/`、`dist/`。
+分工对应到交付物：数据层对应 `data/raw` 的字段规范与 `tools/anonymize.py`；建模与分析对应 `notebooks/`、`data/aggregate/`；可视化对应 `figures/`；看板对应 `src/`、`docs/`。
 
 ## 10. 技术栈
 
